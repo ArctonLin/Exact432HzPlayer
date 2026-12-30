@@ -1,3 +1,16 @@
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+>
+> This legacy open-source Android v1.x project has been superseded by **Exact 432Hz Player v2.0**, featuring real-time true-pitch 432Hz / 528Hz tuning, **ExactDelta** binaural brainwave resonance, encrypted zero-relay P2P streaming from your PC, and **Apple CarPlay / Android Auto** support.
+>
+> - **Official Website:** https://exact432hz.com
+> - **Android:** https://exact432hz.com/android-player/
+> - **iOS & iPadOS:** https://exact432hz.com/ios-player/
+> - **Windows (x64):** https://exact432hz.com/windows-player/
+>
+> ---
+> **本專案已封存且不再維護。** 舊版 Android v1.x 已由全新跨平台版本 **Exact 432Hz Player v2.0**（支援 Windows、Android、iOS、Apple CarPlay 與 Android Auto）取代，請改由上方官方連結下載最新版本。
+
 # Exact 432Hz Player (Android APP)
 
 ### Google Play
